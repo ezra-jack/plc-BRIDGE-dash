@@ -1,0 +1,11 @@
+# Python venv and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated data
+data/sample_stream.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
